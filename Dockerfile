@@ -1,4 +1,4 @@
-FROM ghcr.io/dock0/arch:v3.0.175
+FROM ghcr.io/dock0/arch:v3.0.179
 RUN pacman -S --needed --noconfirm base-devel vim-minimal tree
 ENV EDITOR vim
 WORKDIR /opt/build
